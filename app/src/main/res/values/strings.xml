@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DeskPulse</string>
+    <string name="widget_timer_label">DeskPulse · 久坐倒计时</string>
+    <string name="widget_todo_label">DeskPulse · 待办清单</string>
+    <string name="widget_aihot_label">DeskPulse · AIhot 热点</string>
+    <string name="widget_description">桌面快速查看久坐倒计时并一键开始坐下/离开座位</string>
+    <string name="widget_todo_description">桌面查看待办清单并支持直接勾选完成</string>
+    <string name="widget_aihot_description">大版面 AIhot 今日热点卡片，每小时自动刷新</string>
+</resources>

@@ -1,0 +1,2 @@
+-keep class com.deskpulse.app.data.model.** { *; }
+-dontwarn dev.chrisbanes.haze.**
