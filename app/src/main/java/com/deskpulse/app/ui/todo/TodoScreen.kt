@@ -143,8 +143,7 @@ fun TodoScreen(
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
-                        text = "点击右下角 + 记下今天要做的事
-或在 AIhot 中一键收藏文章到此处",
+                        text = "点击右下角 + 记下今天要做的事\n或在 AIhot 中一键收藏文章到此处",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
